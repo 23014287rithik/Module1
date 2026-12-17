@@ -10,14 +10,9 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
-```
-men_stepped_on_the_moon=input()
-print(men_stepped_on_the_moon)
-```
-
+men_stepped_on_the_moon=input() print(men_stepped_on_the_moon)
 ## Output
-
-![image](https://github.com/user-attachments/assets/262227a8-2eb8-433c-b855-db7311e49a9c)
+<img width="898" height="256" alt="image" src="https://github.com/user-attachments/assets/5668cfe6-41cf-4983-b573-74eb56823f75" />
 
 ## Result
-Thus the program is executed successfully
+Thus the program has been successfully executed.
