@@ -13,17 +13,12 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 ```
-x=int(input(''))
-y=int(input(''))
-x=complex(x,y)
-print(x)
-print(x.real)
-print(x.imag)
+a=int(input()) b=int(input()) x=complex(a,b) print(x) print(x.real) print(x.imag)
 ```
 
 ## Output
-![image](https://github.com/user-attachments/assets/bde369c4-ac10-4d12-8b7f-f85a1e9ec38f)
+<img width="302" height="232" alt="image" src="https://github.com/user-attachments/assets/01e9098c-7c03-4df0-bba0-bb18fa7f7f93" />
 
 
 ## Result
-Thus, the program as been executed successfully.
+Thus the program has been successfully executed
