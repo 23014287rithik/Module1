@@ -9,16 +9,12 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 ```
-v='T'
-b='a'
-print(v)
-print(b)
+print("T")
+print("a")
 ```
 
-
 ## Output
-
-![image](https://github.com/user-attachments/assets/c9f38c13-7835-47c8-aba1-11c420bd9c63)
+<img width="948" height="195" alt="image" src="https://github.com/user-attachments/assets/b8fc10c3-e995-434a-8d9b-ac47ffa13c30" />
 
 ## Result
-Thus, the program is executed sucessfully.
+Thus the program has been successfully executed
